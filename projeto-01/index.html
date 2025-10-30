@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text to Speech</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>SpeechBot</h1>
+
+      <textarea id="text" class="text" placeholder="Enter your text"></textarea>
+
+      <p class="paragrafo">
+        Enter your text above and hit "play." You can choose a different voice
+        by selecting an option from the dropdown menu
+      </p>
+
+      <section class="Settings">
+        <h2>Settings</h2>
+
+        <div class="settings-01">
+          <p>Voice |</p>
+            <label for="voiceSelect">Daniel</label>
+            <select id="voiceSelect"></select>
+            |
+
+            <label for="langSelect">BR</label>
+            <select id="langSelect"></select>
+        </div>
+
+        <div class="settings-02">
+          <label for="speedSelect">Speed</label>
+          <select name="" id="speedSelect"></select>
+        </div>
+
+        <button id="speakButton" class="button">Text to Speech</button>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
